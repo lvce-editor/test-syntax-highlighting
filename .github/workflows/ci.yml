@@ -17,10 +17,11 @@ jobs:
           - name: ubuntu-22.04
             os: ubuntu-22.04
           - name: macos-13
-            os: macos-14
+            # GitHub retired macos-13 and macos-14; keep the required check name.
+            os: macos-15
           - name: windows-2022
             os: windows-2022
-    runs-on: ${{ matrix.os == 'macos-13' && 'macos-15' || matrix.os }}
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
