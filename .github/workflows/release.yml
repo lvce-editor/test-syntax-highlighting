@@ -7,11 +7,12 @@ on:
       - 'v[0-9]+.[0-9]+.[0-9]+'
 
 permissions:
-  id-token: write # Required for OIDC
-  contents: write
+  contents: read
 
 jobs:
   create-release:
+    permissions:
+      contents: write
     name: create-release
     runs-on: ubuntu-22.04
     timeout-minutes: 15
@@ -35,6 +36,8 @@ jobs:
           release_name: ${{ env.RG_VERSION }}
 
   build-release:
+    permissions:
+      id-token: write
     name: build-release
     needs: ['create-release']
     runs-on: ubuntu-22.04
