@@ -20,7 +20,6 @@ jobs:
           - name: ubuntu-22.04
             os: ubuntu-22.04
           - name: macos-26
-            # GitHub retired macos-26 and macos-26; keep the required check name.
             os: macos-26
           - name: windows-2022
             os: windows-2022
