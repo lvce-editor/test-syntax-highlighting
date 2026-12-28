@@ -19,9 +19,8 @@ jobs:
         include:
           - name: ubuntu-22.04
             os: ubuntu-22.04
-          - name: macos-13
-            # GitHub retired macos-13 and macos-14; keep the required check name.
-            os: macos-15
+          - name: macos-26
+            os: macos-26
           - name: windows-2022
             os: windows-2022
     runs-on: ${{ matrix.os }}
