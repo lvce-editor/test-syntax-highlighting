@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:lvce-editor/test-syntax-highlighting.git"
+    "url": "git+https://github.com/lvce-editor/test-syntax-highlighting.git"
   },
   "keywords": [],
   "author": "",
